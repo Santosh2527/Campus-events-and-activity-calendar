@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Events & Activity Calendar</title>
+    <link rel="stylesheet" href="styles1.css">
+</head>
+<body>
+    <header>
+        <h1>Campus Events & Activity Calendar</h1>
+        <p>Stay updated with the latest events happening on campus!</p>
+    </header>
+
+    <main>
+        <section id="event-list">
+            <h2>Upcoming Events</h2>
+            <div class="event-card">
+                <h3>Event Title</h3>
+                <p>Date: <span class="event-date">Date Here</span></p>
+                <p>Description: <span class="event-description">Description Here</span></p>
+            </div>
+            <!-- More event cards will be dynamically added here -->
+        </section>
+
+        <section id="filter-section">
+            <h2>Filter Events</h2>
+            <label for="event-type">Event Type:</label>
+            <select id="event-type">
+                <option value="all">All</option>
+                <option value="workshop">Workshop</option>
+                <option value="seminar">Seminar</option>
+                <option value="meeting">Meeting</option>
+            </select>
+            <button id="filter-button">Filter</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Campus Events Calendar. All rights reserved.</p>
+    </footer>
+
+    <script src="script1.js"></script>
+</body>
+</html>
